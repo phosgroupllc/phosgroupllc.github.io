@@ -380,6 +380,18 @@ h2 {
   border-top: 1px solid var(--rule);
 }
 
+.name-note {
+  padding-block: 56px;
+}
+
+.name-note p:last-child {
+  max-width: 640px;
+  margin-top: 16px;
+  color: var(--secondary);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
 .plain-links {
   display: flex;
   flex-wrap: wrap;
@@ -591,6 +603,10 @@ h2 {
     padding-block: 56px;
   }
 
+  .name-note {
+    padding-block: 40px;
+  }
+
   .section-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 36px;
@@ -723,7 +739,8 @@ h2 {
   }
 
   .hero,
-  .section {
+  .section,
+  .name-note {
     padding-block: 28px;
   }
 
