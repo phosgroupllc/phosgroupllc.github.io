@@ -108,16 +108,16 @@ a:focus-visible {
 .brand-logo {
   display: block;
   flex: 0 0 auto;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
 }
 
 .site-title {
-  font-family: var(--serif);
-  font-size: 29px;
-  font-weight: 500;
+  font-family: "Cinzel", "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.14em;
   white-space: nowrap;
 }
 
@@ -523,8 +523,8 @@ h2 {
   }
 
   .brand-logo {
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: 40px;
   }
 
   .site-title {
